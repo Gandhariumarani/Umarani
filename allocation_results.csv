@@ -1,0 +1,11 @@
+OrderID,Customer,CustomerLocation,Product,Qty,Priority,WarehouseID,WarehouseName,WarehouseLocation,Mode,DistanceKm,PlannedDays,SLADays,TransportCost,DelayRiskPct,RecommendationScore,SLAStatus
+O1001,Alpha Motors,Mumbai,Motor,45,High,WH02,Pune Warehouse,Pune,Express,120.15,1.0,3,13511.25,49.0,15649.56,On Track
+O1003,Core Manufacturing,Delhi,Gearbox,30,High,WH04,Nagpur DC,Nagpur,Express,863.91,2.0,5,69293.25,72.0,65019.26,At Risk
+O1007,Green Auto,Indore,Motor,70,High,WH01,Hyderabad Plant,Hyderabad,Truck,653.6,2.0,4,29951.2,77.7,32063.02,At Risk
+O1009,Icon Fabricators,Surat,Gearbox,50,High,WH02,Pune Warehouse,Pune,Express,313.56,1.0,5,28017.0,60.7,30121.45,At Risk
+O1002,Beta Engineering,Bengaluru,Pump,35,Medium,WH03,Chennai Plant,Chennai,Truck,290.17,1.0,4,14687.14,46.5,19337.14,On Track
+O1005,Eagle Industries,Ahmedabad,Pump,60,Medium,,No feasible warehouse,,,,,5,,,,Unfulfilled
+O1010,Jupiter OEM,Visakhapatnam,Motor,35,Medium,WH01,Hyderabad Plant,Hyderabad,Truck,502.81,2.0,3,23618.02,57.1,31078.02,At Risk
+O1008,Horizon Infra,Raipur,Pump,45,Medium,WH04,Nagpur DC,Nagpur,Truck,263.73,1.0,5,13576.66,49.2,19621.66,On Track
+O1004,Delta Machines,Vijayawada,Motor,55,Low,WH03,Chennai Plant,Chennai,Truck,382.83,1.0,4,18578.86,52.1,28698.86,On Track
+O1006,Falcon Tools,Kochi,Gearbox,40,Low,,No feasible warehouse,,,,,6,,,,Unfulfilled

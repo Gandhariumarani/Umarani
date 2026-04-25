@@ -1,0 +1,13 @@
+WarehouseID,Product,Stock
+WH01,Motor,180
+WH01,Pump,120
+WH01,Gearbox,90
+WH02,Motor,150
+WH02,Pump,80
+WH02,Gearbox,140
+WH03,Motor,100
+WH03,Pump,150
+WH03,Gearbox,70
+WH04,Motor,90
+WH04,Pump,110
+WH04,Gearbox,100

@@ -1,0 +1,4 @@
+Mode,CostPerKm,AvgSpeedKmph,HandlingCost
+Truck,42,55,2500
+MiniTruck,55,48,1500
+Express,75,65,4500

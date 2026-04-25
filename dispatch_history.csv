@@ -1,0 +1,13 @@
+OrderID,DistanceKm,Qty,Priority,Mode,PlannedDays,DeliveryTimeDays,Delay
+H001,710,40,High,Truck,4,5,1
+H002,350,20,Medium,MiniTruck,3,3,0
+H003,1280,55,High,Express,4,4,0
+H004,920,70,Low,Truck,5,7,1
+H005,210,15,Medium,MiniTruck,2,2,0
+H006,1450,80,High,Truck,5,7,1
+H007,620,35,Medium,Truck,4,4,0
+H008,980,45,Low,Truck,5,6,1
+H009,540,60,High,Express,3,3,0
+H010,1190,50,Medium,Truck,5,6,1
+H011,430,25,Low,MiniTruck,3,3,0
+H012,760,30,High,Truck,4,5,1

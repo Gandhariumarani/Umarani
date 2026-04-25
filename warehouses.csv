@@ -1,0 +1,5 @@
+WarehouseID,WarehouseName,Location,Latitude,Longitude,MaxDailyDispatch
+WH01,Hyderabad Plant,Hyderabad,17.3850,78.4867,120
+WH02,Pune Warehouse,Pune,18.5204,73.8567,100
+WH03,Chennai Plant,Chennai,13.0827,80.2707,90
+WH04,Nagpur DC,Nagpur,21.1458,79.0882,80
